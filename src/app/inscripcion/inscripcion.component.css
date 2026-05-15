@@ -1,0 +1,15 @@
+select.form-input {
+  color: var(--foreground);
+  background-color: var(--card);
+}
+
+select.form-input option {
+  background-color: var(--card);
+  color: var(--foreground);
+}
+
+select.form-input option:checked,
+select.form-input option:hover {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}

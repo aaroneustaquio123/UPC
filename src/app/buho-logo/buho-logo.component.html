@@ -1,0 +1,4 @@
+<div class="buho-container" (click)="onLogoClick()" [class.flying]="isFlying">
+  <canvas #canvas [width]="size" [height]="size"></canvas>
+  <span class="hint" *ngIf="!isFlying">¡Tócame!</span>
+</div>
